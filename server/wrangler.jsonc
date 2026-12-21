@@ -1,0 +1,33 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "raise-club-api",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-08",
+  "observability": {
+    "enabled": true
+  },
+  "upload_source_maps": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "raise-club-db",
+      "database_id": "20acadda-e658-4a1c-aa77-ab371292ecb3"
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "LIVE_ROOMS",
+        "class_name": "RoomLive"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "raise-live-v1",
+      "new_sqlite_classes": [
+        "RoomLive"
+      ]
+    }
+  ]
+}
