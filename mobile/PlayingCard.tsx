@@ -31,7 +31,7 @@ export function PlayingCard({ card, width = 48 }: { card: string; width?: number
     <View accessible accessibilityLabel={label + ', ' + color.label}
       style={[styles.card, { width, height }, illustrated && {borderColor: color.ink}]}>
       <Image source={illustrated ? art[suit][rank] : numberFaces[suit][rank]}
-        style={[StyleSheet.absoluteFillObject, {width:'100%', height:'100%'}]}
+        style={[StyleSheet.absoluteFill, {width:'100%', height:'100%'}]}
         resizeMode="stretch" accessible={false} fadeDuration={0} />
     </View>
   );

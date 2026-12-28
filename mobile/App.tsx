@@ -21,7 +21,7 @@ import { theme } from './theme';
 import { RoomsScreen, ProfileScreen, Avatar, type Mode } from './RoomsScreen';
 import { Appear, MotionProvider, MotionPressable } from './Motion';
 
-const VERSION = '0.6.3';
+const VERSION = '0.7.0';
 const TOKEN_KEY = 'raise-club.session.v1';
 const { colors, fonts, radius } = theme;
 
